@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.CATPart binary
+*.CATProduct binary
+*.stp binary
+*.stl binary
+*.png binary
+*.gif binary
