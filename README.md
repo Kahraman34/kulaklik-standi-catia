@@ -131,6 +131,17 @@ Claude Code oturum kayıtlarından okundu. Araçların kurulumu ve bu sayfanın 
 - Açı değiştirmek için kuleyi ya da beşiği 4 mm kadar kaldırıp çevirin ve bırakın.
 - Yatay telefonda tutucular çıkarılır. 36° yalnız yatay telefon içindir.
 
+## Kullanın, değiştirin
+
+Bu depodaki modelleri ve betikleri isteyen herkes izin almadan kullanabilir, değiştirebilir, basabilir ve paylaşabilir.
+
+- **CATIA V5R20 veya üstü:** `catia/` içindeki parçaların özellik ağacı duruyor. Eskizler ve uzunluklar düzenlenebilir.
+- **Başka CAD programları:** `step/` dosyaları açılıp üzerinde oynanabilir, ama özellik ağacı gelmez.
+- **Betikler:** Ölçülerin çoğu [build.py](betikler/build.py) içinde.
+
+Parçalar birbirine formülle bağlı değildir. Birbirine geçen bir ölçüyü (ör. pim, ray, soket) değiştirirseniz karşı parçayı da
+değiştirip boşluğu yeniden ölçün. `stl/` dosyaları yalnız baskı içindir, değişiklikten sonra yeniden dışa aktarılmalıdır.
+
 ## Neyi kanıtlamıyor?
 
 - Baskı yapılmadı. Geçme sıkılığı yazıcıya göre değişebilir.
